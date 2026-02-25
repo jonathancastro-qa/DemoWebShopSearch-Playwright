@@ -67,12 +67,7 @@ npx playwright test tests/demoWebShopSearch.spec.ts
 
 6. Ejecutar un test especifico
 Playwright permite marcar un test o un grupo de tests con .only para que solo se ejecute ese caso. Ejemplo:
-test.only('buscar computer', async ({ page }) => {
-    await page.goto('/');
-    await page.fill('input[name="q"]', 'computer');
-    await page.click('input[value="Search"]');
-    await expect(page.locator('.product-item')).toContainText('Computer');
-  });
+test.only
 
 ### Reportes
 
